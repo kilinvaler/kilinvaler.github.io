@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="../assets/vita-favicon.png">
+<link rel="apple-touch-icon" href="../assets/vita-apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css?v=4">
+<title>Vita Wisdom — vitamin and water reminder</title>
+<meta name="description" content="Free vitamin and supplement reminder for Android, with water tracking, a step counter, my measurements and simple exercises. Works offline, no account needed.">
+<link rel="canonical" href="https://kilinvaler.github.io/vita-wisdom/">
+<link rel="alternate" hreflang="en" href="https://kilinvaler.github.io/vita-wisdom/en/">
+<link rel="alternate" hreflang="ru" href="https://kilinvaler.github.io/vita-wisdom/ru/">
+<link rel="alternate" hreflang="el" href="https://kilinvaler.github.io/vita-wisdom/el/">
+<link rel="alternate" hreflang="de" href="https://kilinvaler.github.io/vita-wisdom/de/">
+<link rel="alternate" hreflang="fr" href="https://kilinvaler.github.io/vita-wisdom/fr/">
+<link rel="alternate" hreflang="es" href="https://kilinvaler.github.io/vita-wisdom/es/">
+<link rel="alternate" hreflang="x-default" href="https://kilinvaler.github.io/vita-wisdom/">
+<meta property="og:title" content="Vita Wisdom">
+<meta property="og:image" content="https://kilinvaler.github.io/assets/vita-wisdom-icon.png">
+</head>
+<body class="home vita">
+<main class="choose">
+  <img class="app-icon" src="../assets/vita-wisdom-icon.png" width="112" height="112" alt="Vita Wisdom">
+  <h1>Vita Wisdom</h1>
+  <p class="lead">Choose your language</p>
+  <div class="lang-grid"><a class="lang-card" href="en/" hreflang="en" lang="en">English</a><a class="lang-card" href="ru/" hreflang="ru" lang="ru">Русский</a><a class="lang-card" href="el/" hreflang="el" lang="el">Ελληνικά</a><a class="lang-card" href="de/" hreflang="de" lang="de">Deutsch</a><a class="lang-card" href="fr/" hreflang="fr" lang="fr">Français</a><a class="lang-card" href="es/" hreflang="es" lang="es">Español</a></div>
+</main>
+<footer><p class="copy">© 2026 kilinvaler</p></footer>
+<script>
+// подсвечиваем язык браузера, без автоматического перехода
+try {
+  var supported = ["en", "ru", "el", "de", "fr", "es"];
+  var pref = (navigator.languages || [navigator.language || 'en']).map(function(x){return (x||'').slice(0,2).toLowerCase();});
+  for (var i = 0; i < pref.length; i++) {
+    if (supported.indexOf(pref[i]) >= 0) {
+      var a = document.querySelector('.lang-card[hreflang="' + pref[i] + '"]');
+      if (a) a.classList.add('suggested');
+      break;
+    }
+  }
+} catch (e) {}
+</script>
+</body>
+</html>

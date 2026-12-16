@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="../assets/pb-favicon.png">
+<link rel="apple-touch-icon" href="../assets/pb-apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css?v=5">
+<title>Plan &amp; Budget — daily planner and expense tracker</title>
+<meta name="description" content="Plan &amp; Budget: daily planner with reminders that arrive on time and a simple monthly budget. Free Android app, 17 languages.">
+<link rel="canonical" href="https://kilinvaler.github.io/plan-budget/">
+<link rel="alternate" hreflang="en" href="https://kilinvaler.github.io/plan-budget/en/">
+<link rel="alternate" hreflang="ru" href="https://kilinvaler.github.io/plan-budget/ru/">
+<link rel="alternate" hreflang="el" href="https://kilinvaler.github.io/plan-budget/el/">
+<link rel="alternate" hreflang="uk" href="https://kilinvaler.github.io/plan-budget/uk/">
+<link rel="alternate" hreflang="bg" href="https://kilinvaler.github.io/plan-budget/bg/">
+<link rel="alternate" hreflang="de" href="https://kilinvaler.github.io/plan-budget/de/">
+<link rel="alternate" hreflang="fr" href="https://kilinvaler.github.io/plan-budget/fr/">
+<link rel="alternate" hreflang="es" href="https://kilinvaler.github.io/plan-budget/es/">
+<link rel="alternate" hreflang="it" href="https://kilinvaler.github.io/plan-budget/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://kilinvaler.github.io/plan-budget/pt/">
+<link rel="alternate" hreflang="pl" href="https://kilinvaler.github.io/plan-budget/pl/">
+<link rel="alternate" hreflang="tr" href="https://kilinvaler.github.io/plan-budget/tr/">
+<link rel="alternate" hreflang="nl" href="https://kilinvaler.github.io/plan-budget/nl/">
+<link rel="alternate" hreflang="ro" href="https://kilinvaler.github.io/plan-budget/ro/">
+<link rel="alternate" hreflang="cs" href="https://kilinvaler.github.io/plan-budget/cs/">
+<link rel="alternate" hreflang="id" href="https://kilinvaler.github.io/plan-budget/id/">
+<link rel="alternate" hreflang="sv" href="https://kilinvaler.github.io/plan-budget/sv/">
+<link rel="alternate" hreflang="x-default" href="https://kilinvaler.github.io/plan-budget/">
+</head>
+<body class="home pb">
+<main class="choose">
+  <img class="app-icon" src="../assets/plan-budget-icon.png" width="112" height="112" alt="Plan &amp; Budget">
+  <h1>Plan &amp; Budget</h1>
+  <p class="lead">Choose your language</p>
+  <div class="lang-grid"><a class="lang-card" href="en/" hreflang="en" lang="en">English</a><a class="lang-card" href="ru/" hreflang="ru" lang="ru">Русский</a><a class="lang-card" href="el/" hreflang="el" lang="el">Ελληνικά</a><a class="lang-card" href="uk/" hreflang="uk" lang="uk">Українська</a><a class="lang-card" href="bg/" hreflang="bg" lang="bg">Български</a><a class="lang-card" href="de/" hreflang="de" lang="de">Deutsch</a><a class="lang-card" href="fr/" hreflang="fr" lang="fr">Français</a><a class="lang-card" href="es/" hreflang="es" lang="es">Español</a><a class="lang-card" href="it/" hreflang="it" lang="it">Italiano</a><a class="lang-card" href="pt/" hreflang="pt-BR" lang="pt">Português</a><a class="lang-card" href="pl/" hreflang="pl" lang="pl">Polski</a><a class="lang-card" href="tr/" hreflang="tr" lang="tr">Türkçe</a><a class="lang-card" href="nl/" hreflang="nl" lang="nl">Nederlands</a><a class="lang-card" href="ro/" hreflang="ro" lang="ro">Română</a><a class="lang-card" href="cs/" hreflang="cs" lang="cs">Čeština</a><a class="lang-card" href="id/" hreflang="id" lang="id">Bahasa Indonesia</a><a class="lang-card" href="sv/" hreflang="sv" lang="sv">Svenska</a></div>
+</main>
+<footer><p class="copy">© 2026 kilinvaler</p></footer>
+<script>
+try {
+  var supported = ["en", "ru", "el", "uk", "bg", "de", "fr", "es", "it", "pt", "pl", "tr", "nl", "ro", "cs", "id", "sv"];
+  var pref = (navigator.languages || [navigator.language || 'en']).map(function(x){return (x||'').slice(0,2).toLowerCase();});
+  for (var i = 0; i < pref.length; i++) {
+    if (supported.indexOf(pref[i]) >= 0) {
+      var a = document.querySelector('.lang-card[lang="' + pref[i] + '"]');
+      if (a) a.classList.add('suggested');
+      break;
+    }
+  }
+} catch (e) {}
+</script>
+</body>
+</html>

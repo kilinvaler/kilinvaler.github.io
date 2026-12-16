@@ -6,15 +6,15 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/style.css?v=5">
-<title>kilinvaler — Water Wisdom, Vita Wisdom, Plan &amp; Budget</title>
-<meta name="description" content="Simple, calm and private Android apps by kilinvaler: Water Wisdom (drink water reminder), Vita Wisdom (vitamin and water reminder) and Plan &amp; Budget (daily planner and expense tracker). Free, no ads, no sign-up.">
+<title>Small steps, big changes — Water Wisdom, Vita Wisdom, Plan &amp; Budget</title>
+<meta name="description" content="Simple, calm and private Android apps: Water Wisdom (drink water reminder), Vita Wisdom (vitamin and water reminder) and Plan &amp; Budget (daily planner and expense tracker). Free, no ads, no sign-up.">
 <link rel="canonical" href="https://kilinvaler.github.io/">
-<meta property="og:title" content="kilinvaler — Android apps">
+<meta property="og:title" content="Small steps, big changes — Android apps">
 <meta property="og:image" content="https://kilinvaler.github.io/assets/plan-budget-icon.png">
 </head>
 <body class="home hub">
 <main class="choose">
-  <h1>kilinvaler</h1>
+  <h1 id="h1">Small steps, big changes</h1>
   <p class="lead" id="sub">Android apps — free, no ads, no sign-up</p>
   <div class="app-list">
     <a class="app-card pb-card" id="c-pb" href="plan-budget/"><img src="assets/plan-budget-icon.png" width="72" height="72" alt=""><span><b>Plan &amp; Budget</b><small id="t-pb">Plan your day, keep your budget</small></span></a>
@@ -22,11 +22,12 @@
     <a class="app-card ww-card" id="c-ww" href="water-wisdom/"><img src="assets/water-wisdom-icon.png" width="72" height="72" alt=""><span><b>Water Wisdom</b><small id="t-ww">drink water reminder</small></span></a>
   </div>
 </main>
-<footer><p><a href="mailto:kilinvaler@hotmail.com">kilinvaler@hotmail.com</a></p><p class="copy">© 2026 kilinvaler</p></footer>
+<footer><p><a href="mailto:kilinvaler@hotmail.com">kilinvaler@hotmail.com</a></p><p class="copy">© 2026</p></footer>
 <script>
 // язык браузера: подписи на этом языке и ссылки сразу на страницу этого языка
 try {
   var SIX = ["en","ru","el","de","fr","es"], PBL = ["en", "ru", "el", "uk", "bg", "de", "fr", "es", "it", "pt", "pl", "tr", "nl", "ro", "cs", "id", "sv"];
+  var H1 = {"en": "Small steps, big changes", "ru": "Маленькие шаги — большие перемены", "el": "Μικρά βήματα, μεγάλες αλλαγές", "de": "Kleine Schritte, große Veränderungen", "fr": "Petits pas, grands changements", "es": "Pequeños pasos, grandes cambios"};
   var SUB = {"en": "Android apps — free, no ads, no sign-up", "ru": "Приложения для Android — бесплатно, без рекламы и регистрации", "el": "Εφαρμογές Android — δωρεάν, χωρίς διαφημίσεις και εγγραφή", "de": "Android-Apps — kostenlos, ohne Werbung und Anmeldung", "fr": "Applications Android — gratuites, sans pub ni inscription", "es": "Apps para Android — gratis, sin anuncios ni registro"}, WWT = {"en": "drink water reminder", "ru": "напоминание пить воду", "el": "υπενθύμιση νερού", "de": "Trink-Erinnerung", "fr": "rappel pour boire de l'eau", "es": "recordatorio para beber agua"}, VWT = {"en": "vitamin and water reminder", "ru": "напоминание о витаминах и воде", "el": "υπενθύμιση βιταμινών και νερού", "de": "Vitamin- und Wasser-Erinnerung", "fr": "rappel vitamines et eau", "es": "recordatorio de vitaminas y agua"}, PBT = {"en": "Plan your day, keep your budget", "ru": "Планируйте день, следите за бюджетом", "el": "Οργανώστε τη μέρα, διαχειριστείτε τα έξοδα", "uk": "Плануйте день, стежте за бюджетом", "bg": "Планирайте деня, следете бюджета си", "de": "Plane deinen Tag, behalte dein Budget im Blick", "fr": "Planifiez votre journée, maîtrisez votre budget", "es": "Planifica tu día, controla tu presupuesto", "it": "Pianifica la giornata, controlla il budget", "pt": "Planeje seu dia, controle seu orçamento", "pl": "Zaplanuj dzień, pilnuj budżetu", "tr": "Gününüzü planlayın, bütçenizi yönetin", "nl": "Plan je dag, houd je budget bij", "ro": "Planifică-ți ziua, urmărește-ți bugetul", "cs": "Naplánujte si den, hlídejte rozpočet", "id": "Rencanakan hari Anda, kelola anggaran", "sv": "Planera dagen, håll koll på budgeten"};
   var pref = (navigator.languages || [navigator.language || 'en']).map(function(x){return (x||'').slice(0,2).toLowerCase();});
   var pb = null, six = null;
@@ -35,7 +36,7 @@ try {
   if (six) {
     document.getElementById('c-vita').href = 'vita-wisdom/' + six + '/'; document.getElementById('t-vita').textContent = VWT[six];
     document.getElementById('c-ww').href = six + '/'; document.getElementById('t-ww').textContent = WWT[six];
-    document.getElementById('sub').textContent = SUB[six]; document.documentElement.lang = six;
+    document.getElementById('sub').textContent = SUB[six]; document.getElementById('h1').textContent = H1[six]; document.documentElement.lang = six;
   }
 } catch (e) {}
 </script>

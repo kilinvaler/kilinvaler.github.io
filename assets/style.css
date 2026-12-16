@@ -82,3 +82,32 @@ footer .disclaimer{max-width:560px;margin:0 auto 12px;font-size:13.5px;opacity:.
 .also{margin-top:26px;font-size:16px}
 .also a{font-weight:700}
 .vita .grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+
+/* plan & budget: изумруд и золото (как иконка) */
+.pb{--ink:#15324A;--ink2:#455E70;--accent:#16865A;--accent2:#B7851F;--bg1:#F3FAF6;--bg2:#ECF2FB;--line:#D6E6DD;
+  background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 55%,#E9E6F6 100%)}
+.pb .lang-card.suggested{box-shadow:0 0 0 3px #16865A33}
+.pb .btn{background:#16865A}
+.pb .grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.pb .grid h3{font-size:15px;letter-spacing:.6px;color:var(--accent)}
+.pb .grid ul{margin:8px 0 0;padding-left:18px;color:var(--ink2);font-size:15.5px}
+.pb .grid li li{margin:5px 0;padding:0;background:none;border:0;border-radius:0;box-shadow:none}
+.pb .grid p+ul{margin-top:8px}
+.pb-tail{text-align:center;color:var(--ink2);max-width:640px;margin:0 auto 20px}
+.pb .lang-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+/* главная: три приложения */
+.hub .choose{max-width:600px}
+.app-list{display:grid;gap:14px;margin-top:10px;text-align:left}
+.app-card{display:flex;align-items:center;gap:16px;padding:16px;border-radius:22px;background:var(--card);border:1px solid var(--line);
+  text-decoration:none;color:var(--ink);box-shadow:0 8px 20px rgba(14,53,80,.08);transition:transform .15s}
+.app-card:hover{transform:translateY(-2px)}
+.app-card img{border-radius:18px;flex:0 0 auto}
+.app-card b{display:block;font-size:20px}
+.app-card small{display:block;color:var(--ink2);font-size:15px;margin-top:2px}
+.app-card small::first-letter{text-transform:uppercase}
+.langpick{position:relative}
+.langpick summary{list-style:none;cursor:pointer;font-size:14px;color:var(--ink2);padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:#ffffffb0}
+.langpick summary::-webkit-details-marker{display:none}
+.langpick[open] summary{background:var(--ink);color:#fff}
+.langpick .langs{position:absolute;right:0;top:40px;z-index:5;width:min(92vw,420px);background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;box-shadow:0 14px 34px rgba(14,53,80,.18)}
+.pb-card{border-left:6px solid #16865A}.vita-card{border-left:6px solid #1F9D6B}.ww-card{border-left:6px solid #1E88E5}

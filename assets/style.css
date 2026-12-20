@@ -116,3 +116,7 @@ footer .disclaimer{max-width:560px;margin:0 auto 12px;font-size:13.5px;opacity:.
 .langpick[open] summary{background:var(--ink);color:#fff}
 .langpick .langs{position:absolute;right:0;top:40px;z-index:5;width:min(92vw,420px);background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;box-shadow:0 14px 34px rgba(14,53,80,.18)}
 .pb-card{border-left:6px solid #16865A}.vita-card{border-left:6px solid #1F9D6B}.ww-card{border-left:6px solid #1E88E5}
+
+.article .art-img{display:block;width:100%;height:auto;border-radius:20px;margin:0 0 20px;background:#fff}
+.article .app-note{font-style:italic;color:var(--ink2);margin-top:26px}
+.article .src{font-size:14px;color:var(--ink2);word-break:break-word}

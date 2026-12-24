@@ -175,3 +175,8 @@ footer .disclaimer{max-width:560px;margin:0 auto 12px;font-size:13.5px;opacity:.
 .video{max-width:760px;margin:8px auto 28px}
 .video .vbox{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(14,53,80,.12);background:#dfe9e2}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* главная: видео под плашками приложений */
+.hub .vids{margin-top:34px;text-align:left}
+.hub .vids h2{font-size:22px;margin:0 0 14px;color:var(--ink,#0b3b33)}
+.hub .vids .video{margin:0 0 22px}

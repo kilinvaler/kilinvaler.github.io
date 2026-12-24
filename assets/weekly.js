@@ -9,4 +9,6 @@ var a=D[L],w=Math.floor((Date.now()/864e5+3)/7)%a.length,it=a[w],e=document.getE
 e.href=it[0];e.querySelector('img').src='assets/articles/'+it[1]+'.webp';
 e.querySelector('.tag').textContent=TAG[L];e.querySelector('h3').textContent=it[2];e.querySelector('p').textContent=it[3];
 e.querySelector('.more').firstChild.nodeValue=MORE[L]+' ';e.lang=L;
+// Приложение, к которому относится статья, — первой плашкой.
+var id=it[0].indexOf('plan-budget/')==0?'c-pb':it[0].indexOf('vita-wisdom/')==0?'c-vita':'c-ww',c=document.getElementById(id);if(c&&c.parentNode)c.parentNode.insertBefore(c,c.parentNode.firstElementChild);
 }catch(x){}})();

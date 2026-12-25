@@ -10,5 +10,16 @@ e.href=it[0];e.querySelector('img').src='assets/articles/'+it[1]+'.webp';
 e.querySelector('.tag').textContent=TAG[L];e.querySelector('h3').textContent=it[2];e.querySelector('p').textContent=it[3];
 e.querySelector('.more').firstChild.nodeValue=MORE[L]+' ';e.lang=L;
 // Приложение, к которому относится статья, — первой плашкой.
+// Все остальные статьи — сеткой «Выберите тему».
+var TH={"en":"Choose a topic","ru":"Выберите тему","el":"Επιλέξτε θέμα","uk":"Оберіть тему","bg":"Изберете тема","de":"Wähle ein Thema","fr":"Choisissez un sujet","es":"Elige un tema","it":"Scegli un argomento","pt":"Escolha um tema","pl":"Wybierz temat","tr":"Bir konu seçin","nl":"Kies een onderwerp","ro":"Alege un subiect","cs":"Vyberte si téma","id":"Pilih topik","sv":"Välj ett ämne"};
+var g=document.getElementById('topics'),gh=document.getElementById('h-topics');
+if(g&&gh){gh.textContent=TH[L]||TH.en;gh.hidden=false;
+ for(var j=1;j<a.length;j++){var t=a[(w+j)%a.length],c0=document.createElement('a');c0.className='topic';c0.href=t[0];c0.lang=L;
+  var im=document.createElement('img');im.src='assets/articles/'+t[1]+'.webp';im.alt='';im.loading='lazy';var sp=document.createElement('span');sp.textContent=t[2];
+  if(j>6)c0.hidden=true;c0.appendChild(im);c0.appendChild(sp);g.appendChild(c0);}
+ if(a.length>7){var SM={"en":"Show more","ru":"Показать ещё","el":"Δείτε περισσότερα","uk":"Показати ще","bg":"Покажи още","de":"Mehr anzeigen","fr":"Voir plus","es":"Ver más","it":"Mostra altro","pt":"Ver mais","pl":"Pokaż więcej","tr":"Daha fazla göster","nl":"Meer tonen","ro":"Arată mai mult","cs":"Zobrazit další","id":"Tampilkan lagi","sv":"Visa fler"};
+  var mb=document.createElement('button');mb.type='button';mb.className='more-t';mb.textContent=SM[L]||SM.en;
+  mb.onclick=function(){Array.prototype.forEach.call(g.querySelectorAll('.topic[hidden]'),function(x){x.hidden=false;});mb.remove();};
+  g.parentNode.insertBefore(mb,g.nextSibling);}}
 var id=it[0].indexOf('plan-budget/')==0?'c-pb':it[0].indexOf('vita-wisdom/')==0?'c-vita':'c-ww',c=document.getElementById(id);if(c&&c.parentNode)c.parentNode.insertBefore(c,c.parentNode.firstElementChild);
 }catch(x){}})();

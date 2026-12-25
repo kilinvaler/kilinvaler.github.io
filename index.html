@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
 <title>Small steps, big changes — Water Wisdom, Vita Wisdom, Plan &amp; Budget</title>
 <meta name="description" content="Simple, calm and private Android apps: Water Wisdom (drink water reminder), Vita Wisdom (vitamin and water reminder) and Plan &amp; Budget (daily planner and expense tracker). Free, no ads, no sign-up.">
 <link rel="canonical" href="https://kilinvaler.github.io/">
@@ -23,9 +23,18 @@
     <a class="app-card vita-card" id="c-vita" href="vita-wisdom/"><img src="assets/vita-wisdom-icon.png" width="72" height="72" alt=""><span><b>Vita Wisdom</b><small id="t-vita">vitamin and water reminder</small></span></a>
     <a class="app-card ww-card" id="c-ww" href="water-wisdom/"><img src="assets/water-wisdom-icon.png" width="72" height="72" alt=""><span><b>Water Wisdom</b><small id="t-ww">drink water reminder</small></span></a>
   </div>
+  <h2 class="sec" id="h-topics" hidden></h2>
+  <div class="topics" id="topics"></div>
   <div class="vids" id="vids" hidden></div>
 </main>
-<footer><p><a href="mailto:kilinvaler@hotmail.com">kilinvaler@hotmail.com</a></p><p class="copy">© 2026</p></footer>
+<footer class="big">
+  <div class="cols">
+    <div><h4 id="f-apps">Apps</h4><a id="f-pb" href="plan-budget/">Plan &amp; Budget</a><a id="f-vita" href="vita-wisdom/">Vita Wisdom</a><a id="f-ww" href="water-wisdom/">Water Wisdom</a></div>
+    <div><h4 id="f-vid">Videos</h4><a href="https://www.youtube.com/@kilinvaler" rel="noopener">YouTube — Small Steps Wisdom</a></div>
+    <div><h4 id="f-con">Contact</h4><a href="mailto:kilinvaler@hotmail.com">kilinvaler@hotmail.com</a></div>
+  </div>
+  <p class="copy">© 2026</p>
+</footer>
 <script>
 // язык браузера: подписи на этом языке и ссылки сразу на страницу этого языка
 try {
@@ -43,7 +52,17 @@ try {
   }
 } catch (e) {}
 </script>
-<script src="assets/weekly.js?v=2"></script>
-<script src="assets/videos.js?v=2"></script>
+<script src="assets/weekly.js?v=3"></script>
+<script src="assets/videos.js?v=5"></script>
+<script>
+// подвал: ссылки и подписи на языке посетителя
+try{
+ var F={en:["Apps","Videos","Contact"],ru:["Приложения","Видео","Контакты"],el:["Εφαρμογές","Βίντεο","Επικοινωνία"],uk:["Застосунки","Відео","Контакти"],bg:["Приложения","Видео","Контакти"],de:["Apps","Videos","Kontakt"],fr:["Applications","Vidéos","Contact"],es:["Apps","Vídeos","Contacto"],it:["App","Video","Contatti"],pt:["Apps","Vídeos","Contato"],pl:["Aplikacje","Wideo","Kontakt"],tr:["Uygulamalar","Videolar","İletişim"],nl:["Apps","Video's","Contact"],ro:["Aplicații","Videoclipuri","Contact"],cs:["Aplikace","Videa","Kontakt"],id:["Aplikasi","Video","Kontak"],sv:["Appar","Videor","Kontakt"]};
+ var pr=(navigator.languages||[navigator.language||'en']).map(function(x){return (x||'').slice(0,2).toLowerCase();}),fl='en';
+ for(var k=0;k<pr.length;k++){if(F[pr[k]]){fl=pr[k];break;}}
+ ['f-apps','f-vid','f-con'].forEach(function(id,n){document.getElementById(id).textContent=F[fl][n];});
+ [['f-pb','c-pb'],['f-vita','c-vita'],['f-ww','c-ww']].forEach(function(x){document.getElementById(x[0]).href=document.getElementById(x[1]).getAttribute('href');});
+}catch(e){}
+</script>
 </body>
 </html>

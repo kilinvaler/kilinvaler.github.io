@@ -6,7 +6,7 @@ var MORE={"en": "Read", "ru": "Читать", "el": "Διαβάστε", "uk": "�
 var pref=(navigator.languages||[navigator.language||'en']).map(function(x){return (x||'').slice(0,2).toLowerCase();});
 var L='en';for(var i=0;i<pref.length;i++){if(D[pref[i]]){L=pref[i];break;}}
 var a=D[L],w=Math.floor((Date.now()/864e5+3)/7)%a.length,it=a[w],e=document.getElementById('wk');if(!e)return;
-e.href=it[0];e.querySelector('img').src='assets/articles/'+it[1]+'.webp';
+e.href=it[0];e.querySelector('img').src='assets/articles/'+it[1]+'.webp?v=2';
 e.querySelector('.tag').textContent=TAG[L];e.querySelector('h3').textContent=it[2];e.querySelector('p').textContent=it[3];
 e.querySelector('.more').firstChild.nodeValue=MORE[L]+' ';e.lang=L;
 // Приложение, к которому относится статья, — первой плашкой.
@@ -15,11 +15,13 @@ var TH={"en":"Choose a topic","ru":"Выберите тему","el":"Επιλέ�
 var g=document.getElementById('topics'),gh=document.getElementById('h-topics');
 if(g&&gh){gh.textContent=TH[L]||TH.en;gh.hidden=false;
  for(var j=1;j<a.length;j++){var t=a[(w+j)%a.length],c0=document.createElement('a');c0.className='topic';c0.href=t[0];c0.lang=L;
-  var im=document.createElement('img');im.src='assets/articles/'+t[1]+'.webp';im.alt='';im.loading='lazy';var sp=document.createElement('span');sp.textContent=t[2];
+  var im=document.createElement('img');im.src='assets/articles/'+t[1]+'.webp?v=2';im.alt='';im.loading='lazy';im.className='cv';var bd=document.createElement('img');bd.className='badge';bd.alt='';bd.src='assets/'+(t[0].indexOf('plan-budget/')==0?'plan-budget':t[0].indexOf('vita-wisdom/')==0?'vita-wisdom':'water-wisdom')+'-icon.png';c0.appendChild(bd);var sp=document.createElement('span');sp.textContent=t[2];
   if(j>6)c0.hidden=true;c0.appendChild(im);c0.appendChild(sp);g.appendChild(c0);}
  if(a.length>7){var SM={"en":"Show more","ru":"Показать ещё","el":"Δείτε περισσότερα","uk":"Показати ще","bg":"Покажи още","de":"Mehr anzeigen","fr":"Voir plus","es":"Ver más","it":"Mostra altro","pt":"Ver mais","pl":"Pokaż więcej","tr":"Daha fazla göster","nl":"Meer tonen","ro":"Arată mai mult","cs":"Zobrazit další","id":"Tampilkan lagi","sv":"Visa fler"};
   var mb=document.createElement('button');mb.type='button';mb.className='more-t';mb.textContent=SM[L]||SM.en;
-  mb.onclick=function(){Array.prototype.forEach.call(g.querySelectorAll('.topic[hidden]'),function(x){x.hidden=false;});mb.remove();};
+  var SL={"en":"Show less","ru":"Свернуть","el":"Λιγότερα","uk":"Згорнути","bg":"Скрий","de":"Weniger anzeigen","fr":"Voir moins","es":"Ver menos","it":"Mostra meno","pt":"Ver menos","pl":"Pokaż mniej","tr":"Daha az göster","nl":"Minder tonen","ro":"Arată mai puțin","cs":"Zobrazit méně","id":"Tampilkan lebih sedikit","sv":"Visa färre"},open=false;
+  mb.onclick=function(){open=!open;Array.prototype.forEach.call(g.querySelectorAll('.topic'),function(x,n){if(n>=6)x.hidden=!open;});
+   mb.textContent=open?(SL[L]||SL.en):(SM[L]||SM.en);if(!open)gh.scrollIntoView({behavior:'smooth'});};
   g.parentNode.insertBefore(mb,g.nextSibling);}}
 var id=it[0].indexOf('plan-budget/')==0?'c-pb':it[0].indexOf('vita-wisdom/')==0?'c-vita':'c-ww',c=document.getElementById(id);if(c&&c.parentNode)c.parentNode.insertBefore(c,c.parentNode.firstElementChild);
 }catch(x){}})();

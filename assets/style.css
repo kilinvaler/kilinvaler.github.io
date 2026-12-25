@@ -199,7 +199,10 @@ footer .disclaimer{max-width:560px;margin:0 auto 12px;font-size:13.5px;opacity:.
 .topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
  text-decoration:none;color:var(--ink);box-shadow:0 6px 18px rgba(14,53,80,.06);transition:transform .15s}
 .topic:hover{transform:translateY(-2px)}
-.topic img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff}
+.topic{position:relative}
+.topic .cv{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff}
+.topic .badge{position:absolute;top:8px;left:8px;width:30px;height:30px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+@media(min-width:760px){.topic .badge{width:38px;height:38px;border-radius:10px;top:10px;left:10px}}
 .topic span{display:block;padding:10px 12px 14px;font-weight:700;font-size:15px;line-height:1.3}
 @media(min-width:760px){.topic span{padding:14px 16px 18px;font-size:17px}}
 /* видео-карточки: плеер грузится только по нажатию */
@@ -226,3 +229,7 @@ footer.big .copy{margin-top:22px;text-align:center}
 .more-t:hover{background:var(--accent);color:#fff}
 .hub .wk .tag{align-self:flex-start}
 .hub .vids{margin-top:10px}
+/* крупнее ссылки «Читать →» и кнопка «Показать ещё» */
+.wk .more,.art-card .more{font-size:19px}
+.wk .more b,.art-card .more b{font-size:26px}
+.more-t{font-size:18px;padding:14px 32px}

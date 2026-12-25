@@ -2,7 +2,7 @@
 // Новое видео — добавить строку в VIDS. Когда видео станет много, можно показывать по очереди, как статью недели.
 (function(){try{
 var VIDS=[
- {id:'-wSxshw8shk',lang:'ru',title:'Как всё успевать и не выгорать'},
+ {id:'oS5LJz5KvjM',lang:'ru',title:'Как всё успевать и не выгорать'},
  {id:'mR4DLdTGbnA',lang:'*',title:'Plan & Budget'}
 ];
 var HEAD={en:'Videos',ru:'Видео',el:'Βίντεο',uk:'Відео',bg:'Видео',de:'Videos',fr:'Vidéos',es:'Vídeos',it:'Video',pt:'Vídeos',pl:'Wideo',tr:'Videolar',nl:"Video's",ro:'Videoclipuri',cs:'Videa',id:'Video',sv:'Videor'};

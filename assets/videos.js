@@ -5,6 +5,7 @@ var VIDS=[
  {id:'oS5LJz5KvjM',lang:'ru',title:'Как всё успевать и не выгорать'},
  {id:'VYSbb4TQuWE',lang:'ru',title:'Почему вас не понимают — и как это исправить'},
  {id:'B3BmYbqdmB0',lang:'el',title:'Πώς να τα προλαβαίνετε όλα'},
+ {id:'AfiazJkO40k',lang:'el',title:'Γιατί δεν σας καταλαβαίνουν — και πώς να το διορθώσετε'},
  {id:'mR4DLdTGbnA',lang:'*',title:'Plan & Budget'}
 ];
 var HEAD={en:'Videos',ru:'Видео',el:'Βίντεο',uk:'Відео',bg:'Видео',de:'Videos',fr:'Vidéos',es:'Vídeos',it:'Video',pt:'Vídeos',pl:'Wideo',tr:'Videolar',nl:"Video's",ro:'Videoclipuri',cs:'Videa',id:'Video',sv:'Videor'};

@@ -3,6 +3,7 @@
 (function(){try{
 var VIDS=[
  {id:'oS5LJz5KvjM',lang:'ru',title:'Как всё успевать и не выгорать'},
+ {id:'VYSbb4TQuWE',lang:'ru',title:'Почему вас не понимают — и как это исправить'},
  {id:'B3BmYbqdmB0',lang:'el',title:'Πώς να τα προλαβαίνετε όλα'},
  {id:'mR4DLdTGbnA',lang:'*',title:'Plan & Budget'}
 ];

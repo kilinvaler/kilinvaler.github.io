@@ -5,6 +5,7 @@ var VIDS=[
  {id:'C5k0AtQh2fs',lang:'ru',title:'Как перестать откладывать дела на потом'},
  {id:'oS5LJz5KvjM',lang:'ru',title:'Как всё успевать и не выгорать'},
  {id:'VYSbb4TQuWE',lang:'ru',title:'Почему вас не понимают — и как это исправить'},
+ {id:'lmorCf_TS_U',lang:'el',title:'Πώς να σταματήσετε να αναβάλλετε'},
  {id:'B3BmYbqdmB0',lang:'el',title:'Πώς να τα προλαβαίνετε όλα'},
  {id:'AfiazJkO40k',lang:'el',title:'Γιατί δεν σας καταλαβαίνουν — και πώς να το διορθώσετε'},
  {id:'mR4DLdTGbnA',lang:'*',title:'Plan & Budget'}
